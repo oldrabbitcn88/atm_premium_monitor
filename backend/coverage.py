@@ -224,12 +224,21 @@ def _days_in_month(year, month):
     return (datetime.date(year, month + 1, 1) - datetime.timedelta(days=1)).day
 
 
+# Exact BNY liquidity/Treasury share classes accepted by the canonical collector.
+# DRELIQP ID: IE00B14RXJ38; DREUSTP ID: IE00B14RXK43.
+_BNY_MONEY_MARKET_TICKERS = frozenset({"DRELIQP ID", "DREUSTP ID"})
+
+
 def classify(row):
     """把一行持仓归入 bucket。依赖 name/ticker/asset_class 文本 + 数量/市值符号。"""
     text = _text(row)
     up = _text_all(row).upper()
     qty = row.get("quantity")
     mv = row.get("market_value")
+
+    tk = str(row.get("ticker") or "").strip().upper()
+    if tk in _BNY_MONEY_MARKET_TICKERS:
+        return BUCKET_CASH
 
     if _CASH_PAT.search(up) and not _OPT_PAT.search(up):
         return BUCKET_CASH
@@ -254,7 +263,6 @@ def classify(row):
                     bool(re.search(r"WRITTEN|SHORT|SOLD|賣出|卖出|空頭|空头", up))
             return BUCKET_CALL_SHORT if short else BUCKET_CALL_LONG
 
-    tk = str(row.get("ticker") or "").strip().upper()
     tk_num = re.sub(r"^0+", "", re.sub(r"[^0-9]", "", tk)) or None
     if tk_num and tk_num in {t.lstrip("0") for t in INDEX_ETF_TICKERS}:
         return BUCKET_INDEX_ETF

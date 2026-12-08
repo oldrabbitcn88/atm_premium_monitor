@@ -30,6 +30,14 @@ LONG_EQUIV = EQUITY_MV + ETF_MV + FUT_NOTIONAL
 IDX = 26000.0
 
 
+class TestBnyCashClassification(unittest.TestCase):
+    def test_only_verified_share_classes_are_cash(self):
+        row = {"name": "BNYM-USD LIQ-ADVANT", "market_value": 78.4, "quantity": 10}
+        for ticker in ("DRELIQP ID", "DREUSTP ID"):
+            self.assertEqual(classify(dict(row, ticker=ticker)), BUCKET_CASH)
+        self.assertNotEqual(classify(dict(row, ticker="DRELIQH ID")), BUCKET_CASH)
+
+
 class TestColumnMapping(unittest.TestCase):
     def test_aliases_en_and_zh(self):
         self.assertEqual(map_column("Market Value (HKD)"), "market_value")

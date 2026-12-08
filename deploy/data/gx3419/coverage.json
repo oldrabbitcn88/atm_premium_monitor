@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-25T19:43:49+08:00",
+ "generated_at": "2026-12-08T20:35:31+08:00",
  "note": "备兑覆盖比率 = 卖出认购期权标的名义 / (正股市值+指数ETF市值+指数期货多头名义)",
  "upstream_repository": "oldrabbitcn88/3419-covered-call-monitor",
  "upstream_dates": [
@@ -20,7 +20,16 @@
   "2026-11-18",
   "2026-11-19",
   "2026-11-20",
-  "2026-11-24"
+  "2026-11-24",
+  "2026-11-25",
+  "2026-11-26",
+  "2026-11-27",
+  "2026-11-30",
+  "2026-12-01",
+  "2026-12-02",
+  "2026-12-03",
+  "2026-12-04",
+  "2026-12-07"
  ],
  "series": [
   {
@@ -951,7 +960,7 @@
      "multiplier": 50.0,
      "market_value": -814200.0,
      "side": "short",
-     "delta_est": 0.04224663101243464,
+     "delta_est": 0.0422466310124347,
      "dte": 2
     }
    ],
@@ -1169,6 +1178,582 @@
    "warnings": [],
    "nav_total": 3015967423.06,
    "long_vs_nav": 1.005576
+  },
+  {
+   "as_of": "2026-11-25",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 0.9979,
+   "nav_implied": 2987060383.81,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 21966.01,
+   "index_level_source": "upstream",
+   "equity_mv": 1971495416.17,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1024900250.0,
+   "long_index_equiv": 2996395666.17,
+   "cash_mv": 133386391.23,
+   "other_mv": 0.0,
+   "short_call_contracts": 2714.0,
+   "short_call_mv": -1357000.0,
+   "short_call_spot_notional": 2980787557.0,
+   "short_call_strike_notional": 3066820000.0,
+   "coverage_spot": 0.994791,
+   "coverage_strike": 1.023503,
+   "coverage_delta_est": 0.027631,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 22600.0,
+   "wavg_moneyness": 0.028862,
+   "wavg_dte": 2.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HANG SENG INDEX 11/27/26 22600",
+     "ticker": "HSI 11/27/26 C22600",
+     "contracts": -2714.0,
+     "strike": 22600.0,
+     "expiry": "2026-11-27",
+     "multiplier": 50.0,
+     "market_value": -1357000.0,
+     "side": "short",
+     "delta_est": 0.02777586899676554,
+     "dte": 2
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 935.0,
+     "price": 21923.0,
+     "multiplier": 50.0,
+     "notional": 1024900250.0,
+     "expiry": "2026-12-30",
+     "market_value": -13733150.0
+    }
+   ],
+   "bucket_counts": {
+    "EQUITY": 95,
+    "CASH": 2,
+    "CALL_SHORT": 1,
+    "FUTURE_LONG": 1
+   },
+   "warnings": [],
+   "nav_total": 2987130728.5,
+   "long_vs_nav": 1.003102
+  },
+  {
+   "as_of": "2026-11-26",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 0.9975,
+   "nav_implied": 3023746983.46,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 22226.88,
+   "index_level_source": "upstream",
+   "equity_mv": 1994913020.37,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1038083750.0,
+   "long_index_equiv": 3032996770.37,
+   "cash_mv": 211762268.68,
+   "other_mv": 0.0,
+   "short_call_contracts": 2714.0,
+   "short_call_mv": -1221300.0,
+   "short_call_spot_notional": 3016187616.0,
+   "short_call_strike_notional": 3066820000.0,
+   "coverage_spot": 0.994458,
+   "coverage_strike": 1.011152,
+   "coverage_delta_est": 0.056168,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 22600.0,
+   "wavg_moneyness": 0.016787,
+   "wavg_dte": 1.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HANG SENG INDEX 11/27/26 22600",
+     "ticker": "HSI 11/27/26 C22600",
+     "contracts": -2714.0,
+     "strike": 22600.0,
+     "expiry": "2026-11-27",
+     "multiplier": 50.0,
+     "market_value": -1221300.0,
+     "side": "short",
+     "delta_est": 0.056480929921650436,
+     "dte": 1
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 935.0,
+     "price": 22205.0,
+     "multiplier": 50.0,
+     "notional": 1038083750.0,
+     "expiry": "2026-12-30",
+     "market_value": -549650.0
+    }
+   ],
+   "bucket_counts": {
+    "EQUITY": 95,
+    "CASH": 3,
+    "FUTURE_LONG": 1,
+    "CALL_SHORT": 1
+   },
+   "warnings": [],
+   "nav_total": 3023768319.45,
+   "long_vs_nav": 1.003052
+  },
+  {
+   "as_of": "2026-11-27",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 0.9967,
+   "nav_implied": 3089876882.71,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 22694.77,
+   "index_level_source": "upstream",
+   "equity_mv": 2036962191.05,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1060991250.0,
+   "long_index_equiv": 3097953441.05,
+   "cash_mv": 211619228.8,
+   "other_mv": 0.0,
+   "short_call_contracts": 2714.0,
+   "short_call_mv": 0.0,
+   "short_call_spot_notional": 3079680289.0,
+   "short_call_strike_notional": 3066820000.0,
+   "coverage_spot": 0.994102,
+   "coverage_strike": 0.98995,
+   "coverage_delta_est": 0.994102,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 22600.0,
+   "wavg_moneyness": -0.004176,
+   "wavg_dte": 0.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HANG SENG INDEX 11/27/26 22600",
+     "ticker": "HSI 11/27/26 C22600",
+     "contracts": -2714.0,
+     "strike": 22600.0,
+     "expiry": "2026-11-27",
+     "multiplier": 50.0,
+     "market_value": 0.0,
+     "side": "short",
+     "delta_est": 1.0,
+     "dte": 0
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 935.0,
+     "price": 22695.0,
+     "multiplier": 50.0,
+     "notional": 1060991250.0,
+     "expiry": "2026-12-30",
+     "market_value": 22357850.0
+    }
+   ],
+   "bucket_counts": {
+    "EQUITY": 95,
+    "CASH": 3,
+    "FUTURE_LONG": 1,
+    "CALL_SHORT": 1
+   },
+   "warnings": [],
+   "nav_total": 3089824589.7,
+   "long_vs_nav": 1.002631
+  },
+  {
+   "as_of": "2026-11-30",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 0.9997,
+   "nav_implied": 3090464946.48,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 22902.43,
+   "index_level_source": "upstream",
+   "equity_mv": 2055594811.02,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1069359500.0,
+   "long_index_equiv": 3124954311.02,
+   "cash_mv": 211658250.6,
+   "other_mv": 0.0,
+   "short_call_contracts": 2698.0,
+   "short_call_mv": -18481300.0,
+   "short_call_spot_notional": 3089537807.0,
+   "short_call_strike_notional": 3109445000.0,
+   "coverage_spot": 0.988667,
+   "coverage_strike": 0.995037,
+   "coverage_delta_est": 0.379155,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 23050.0,
+   "wavg_moneyness": 0.006443,
+   "wavg_dte": 4.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HSI WEEKLY OPTIONS 12/04/26 23050",
+     "ticker": "HSI WEEKLY OPTIONS 1",
+     "contracts": -2698.0,
+     "strike": 23050.0,
+     "expiry": "2026-12-04",
+     "multiplier": 50.0,
+     "market_value": -18481300.0,
+     "side": "short",
+     "delta_est": 0.38350135805603836,
+     "dte": 4
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 935.0,
+     "price": 22874.0,
+     "multiplier": 50.0,
+     "notional": 1069359500.0,
+     "expiry": "2026-12-30",
+     "market_value": 30726100.0
+    }
+   ],
+   "bucket_counts": {
+    "EQUITY": 95,
+    "CASH": 3,
+    "FUTURE_LONG": 1,
+    "CALL_SHORT": 1
+   },
+   "warnings": [],
+   "nav_total": 3090574846.74,
+   "long_vs_nav": 1.011124
+  },
+  {
+   "as_of": "2026-12-01",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 0.996,
+   "nav_implied": 3088192832.33,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 22800.89,
+   "index_level_source": "upstream",
+   "equity_mv": 2046479889.97,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1066835000.0,
+   "long_index_equiv": 3113314889.97,
+   "cash_mv": 211882553.72,
+   "other_mv": 0.0,
+   "short_call_contracts": 2698.0,
+   "short_call_mv": -9308100.0,
+   "short_call_spot_notional": 3075840061.0,
+   "short_call_strike_notional": 3109445000.0,
+   "coverage_spot": 0.987963,
+   "coverage_strike": 0.998757,
+   "coverage_delta_est": 0.274181,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 23050.0,
+   "wavg_moneyness": 0.010925,
+   "wavg_dte": 3.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HSI WEEKLY OPTIONS 12/04/26 23050",
+     "ticker": "HSI WEEKLY OPTIONS 1",
+     "contracts": -2698.0,
+     "strike": 23050.0,
+     "expiry": "2026-12-04",
+     "multiplier": 50.0,
+     "market_value": -9308100.0,
+     "side": "short",
+     "delta_est": 0.2775218783897121,
+     "dte": 3
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 935.0,
+     "price": 22820.0,
+     "multiplier": 50.0,
+     "notional": 1066835000.0,
+     "expiry": "2026-12-30",
+     "market_value": 28201600.0
+    }
+   ],
+   "bucket_counts": {
+    "EQUITY": 95,
+    "CASH": 3,
+    "FUTURE_LONG": 1,
+    "CALL_SHORT": 1
+   },
+   "warnings": [],
+   "nav_total": 3088272027.1,
+   "long_vs_nav": 1.008109
+  },
+  {
+   "as_of": "2026-12-02",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 0.993,
+   "nav_implied": 3078837779.46,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 22663.35,
+   "index_level_source": "upstream",
+   "equity_mv": 2034152976.7,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1060944500.0,
+   "long_index_equiv": 3095097476.7,
+   "cash_mv": 211846155.22,
+   "other_mv": 0.0,
+   "short_call_contracts": 2698.0,
+   "short_call_mv": -2563100.0,
+   "short_call_spot_notional": 3057285915.0,
+   "short_call_strike_notional": 3109445000.0,
+   "coverage_spot": 0.987783,
+   "coverage_strike": 1.004636,
+   "coverage_delta_est": 0.126568,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 23050.0,
+   "wavg_moneyness": 0.017061,
+   "wavg_dte": 2.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HSI WEEKLY OPTIONS 12/04/26 23050",
+     "ticker": "HSI WEEKLY OPTIONS 1",
+     "contracts": -2698.0,
+     "strike": 23050.0,
+     "expiry": "2026-12-04",
+     "multiplier": 50.0,
+     "market_value": -2563100.0,
+     "side": "short",
+     "delta_est": 0.1281338342421227,
+     "dte": 2
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 935.0,
+     "price": 22694.0,
+     "multiplier": 50.0,
+     "notional": 1060944500.0,
+     "expiry": "2026-12-30",
+     "market_value": 22311100.0
+    }
+   ],
+   "bucket_counts": {
+    "EQUITY": 95,
+    "CASH": 3,
+    "FUTURE_LONG": 1,
+    "CALL_SHORT": 1
+   },
+   "warnings": [],
+   "nav_total": 3078736321.96,
+   "long_vs_nav": 1.005314
+  },
+  {
+   "as_of": "2026-12-03",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 0.9923,
+   "nav_implied": 3063781152.88,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 22536.62,
+   "index_level_source": "upstream",
+   "equity_mv": 2022801584.6,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1052436000.0,
+   "long_index_equiv": 3075237584.6,
+   "cash_mv": 211810773.11,
+   "other_mv": 0.0,
+   "short_call_contracts": 2698.0,
+   "short_call_mv": -269800.0,
+   "short_call_spot_notional": 3040190038.0,
+   "short_call_strike_notional": 3109445000.0,
+   "coverage_spot": 0.988603,
+   "coverage_strike": 1.011124,
+   "coverage_delta_est": 0.01574,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 23050.0,
+   "wavg_moneyness": 0.02278,
+   "wavg_dte": 1.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HSI WEEKLY OPTIONS 12/04/26 23050",
+     "ticker": "HSI WEEKLY OPTIONS 1",
+     "contracts": -2698.0,
+     "strike": 23050.0,
+     "expiry": "2026-12-04",
+     "multiplier": 50.0,
+     "market_value": -269800.0,
+     "side": "short",
+     "delta_est": 0.015920954518136854,
+     "dte": 1
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 935.0,
+     "price": 22512.0,
+     "multiplier": 50.0,
+     "notional": 1052436000.0,
+     "expiry": "2026-12-30",
+     "market_value": 13802600.0
+    }
+   ],
+   "bucket_counts": {
+    "EQUITY": 95,
+    "CASH": 3,
+    "FUTURE_LONG": 1,
+    "CALL_SHORT": 1
+   },
+   "warnings": [],
+   "nav_total": 3063662336.81,
+   "long_vs_nav": 1.003778
+  },
+  {
+   "as_of": "2026-12-04",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 0.9921,
+   "nav_implied": 3028488003.23,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 22272.52,
+   "index_level_source": "upstream",
+   "equity_mv": 1999094037.37,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1040795250.0,
+   "long_index_equiv": 3039889287.37,
+   "cash_mv": 211786391.04,
+   "other_mv": 0.0,
+   "short_call_contracts": 2698.0,
+   "short_call_mv": 0.0,
+   "short_call_spot_notional": 3004562948.0,
+   "short_call_strike_notional": 3109445000.0,
+   "coverage_spot": 0.988379,
+   "coverage_strike": 1.022881,
+   "coverage_delta_est": 0.0,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 23050.0,
+   "wavg_moneyness": 0.034908,
+   "wavg_dte": 0.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HSI WEEKLY OPTIONS 12/04/26 23050",
+     "ticker": "HSI WEEKLY OPTIONS 1",
+     "contracts": -2698.0,
+     "strike": 23050.0,
+     "expiry": "2026-12-04",
+     "multiplier": 50.0,
+     "market_value": 0.0,
+     "side": "short",
+     "delta_est": 0.0,
+     "dte": 0
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 935.0,
+     "price": 22263.0,
+     "multiplier": 50.0,
+     "notional": 1040795250.0,
+     "expiry": "2026-12-30",
+     "market_value": 2161850.0
+    }
+   ],
+   "bucket_counts": {
+    "EQUITY": 95,
+    "CASH": 3,
+    "FUTURE_LONG": 1,
+    "CALL_SHORT": 1
+   },
+   "warnings": [],
+   "nav_total": 3028492030.32,
+   "long_vs_nav": 1.003763
+  },
+  {
+   "as_of": "2026-12-07",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 0.9916,
+   "nav_implied": 3040808707.14,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 22351.86,
+   "index_level_source": "upstream",
+   "equity_mv": 2023943654.38,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1046311750.0,
+   "long_index_equiv": 3070255404.38,
+   "cash_mv": 211820878.89,
+   "other_mv": 0.0,
+   "short_call_contracts": 2698.0,
+   "short_call_mv": -15243700.0,
+   "short_call_spot_notional": 3015265914.0,
+   "short_call_strike_notional": 3041995000.0,
+   "coverage_spot": 0.98209,
+   "coverage_strike": 0.990795,
+   "coverage_delta_est": 0.334415,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 22550.0,
+   "wavg_moneyness": 0.008865,
+   "wavg_dte": 4.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HSI WEEKLY OPTIONS 12/11/26 22550",
+     "ticker": "HSI WEEKLY OPTIONS 1",
+     "contracts": -2698.0,
+     "strike": 22550.0,
+     "expiry": "2026-12-11",
+     "multiplier": 50.0,
+     "market_value": -15243700.0,
+     "side": "short",
+     "delta_est": 0.3405142121733564,
+     "dte": 4
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 935.0,
+     "price": 22381.0,
+     "multiplier": 50.0,
+     "notional": 1046311750.0,
+     "expiry": "2026-12-30",
+     "market_value": 7678350.0
+    }
+   ],
+   "bucket_counts": {
+    "EQUITY": 95,
+    "CASH": 3,
+    "FUTURE_LONG": 1,
+    "CALL_SHORT": 1
+   },
+   "warnings": [],
+   "nav_total": 3040795127.5,
+   "long_vs_nav": 1.009688
   }
  ]
 }
