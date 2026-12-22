@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:40:47+08:00",
+ "generated_at": "2026-12-22T17:33:42+08:00",
  "note": "备兑覆盖比率 = 卖出认购期权标的名义 / (正股市值+指数ETF市值+指数期货多头名义)",
  "upstream_repository": "oldrabbitcn88/3419-covered-call-monitor",
  "upstream_dates": [
@@ -37,7 +37,8 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-21"
  ],
  "series": [
   {
@@ -2298,6 +2299,70 @@
    "warnings": [],
    "nav_total": 3012230259.07,
    "long_vs_nav": 1.001033
+  },
+  {
+   "as_of": "2026-12-21",
+   "fund": "3419.HK",
+   "official_coverage_pct_nav": 1.0032,
+   "nav_implied": 3022647727.27,
+   "source_url": "https://www.globalxetfs.com.hk/funds/covered-call-etf/",
+   "index_level": 22214.8,
+   "index_level_source": "upstream",
+   "equity_mv": 2007742366.47,
+   "index_etf_mv": 0.0,
+   "futures_notional": 1033782400.0,
+   "long_index_equiv": 3041524766.47,
+   "cash_mv": 446790428.71,
+   "other_mv": 0.0,
+   "short_call_contracts": 2730.0,
+   "short_call_mv": -41905500.0,
+   "short_call_spot_notional": 3032320200.0,
+   "short_call_strike_notional": 3003000000.0,
+   "coverage_spot": 0.996974,
+   "coverage_strike": 0.987334,
+   "coverage_delta_est": 0.625543,
+   "delta_vol_assumed": 0.2,
+   "wavg_strike": 22000.0,
+   "wavg_moneyness": -0.009669,
+   "wavg_dte": 9.0,
+   "n_call_legs": 1,
+   "n_future_legs": 1,
+   "put_legs": [],
+   "call_legs": [
+    {
+     "name": "CALL HANG SENG INDEX 12/30/26 22000",
+     "ticker": "HSI 12/30/26 C22000",
+     "contracts": -2730.0,
+     "strike": 22000.0,
+     "expiry": "2026-12-30",
+     "multiplier": 50.0,
+     "market_value": -41905500.0,
+     "side": "short",
+     "delta_est": 0.6274415666847242,
+     "dte": 9
+    }
+   ],
+   "future_legs": [
+    {
+     "name": "HANG SENG IDX FUT 12/30/26",
+     "ticker": "HIZ6",
+     "contracts": 931.0,
+     "price": 22208.0,
+     "multiplier": 50.0,
+     "notional": 1033782400.0,
+     "expiry": "2026-12-30",
+     "market_value": -295000.0
+    }
+   ],
+   "bucket_counts": {
+    "CASH": 3,
+    "EQUITY": 95,
+    "FUTURE_LONG": 1,
+    "CALL_SHORT": 1
+   },
+   "warnings": [],
+   "nav_total": 3022545153.36,
+   "long_vs_nav": 1.006279
   }
  ]
 }
